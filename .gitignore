@@ -5,7 +5,13 @@ __pycache__/
 !/input/example.png
 /models/
 /temp/
-/custom_nodes/
+# !/custom_nodes/ (We want to keep our custom nodes)
+!custom_nodes/
+custom_nodes/*
+!custom_nodes/ComfyUI-WanVideoWrapper/
+!custom_nodes/ComfyUI-GGUF/
+!custom_nodes/ComfyUI-VideoHelperSuite/
+!custom_nodes/ComfyUI-KJNodes/
 !custom_nodes/example_node.py.example
 extra_model_paths.yaml
 /.vs
